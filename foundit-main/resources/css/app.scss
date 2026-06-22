@@ -1,0 +1,322 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-main: #0f2b4c;
+    --color-secondary: #e8410a;
+    --color-third: #f5f0eb;
+    --color-text: #1a1a2e;
+    --font-display: "Syne", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 24px;
+    --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-third);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+    color: var(--color-main);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+.admin-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 2.5rem 3rem;
+
+    @media (max-width: 768px) {
+        padding: 1.25rem 1rem 2rem;
+    }
+}
+
+.admin-page__header {
+    margin-bottom: 2rem;
+}
+
+.admin-page__title {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--color-main);
+    line-height: 1.2;
+}
+
+.admin-page__subtitle {
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    color: var(--color-text);
+    opacity: 0.55;
+    margin-top: 0.5rem;
+    line-height: 1.5;
+}
+
+.admin-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.admin-grid--2 {
+    grid-template-columns: repeat(2, 1fr);
+
+    @media (max-width: 900px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.admin-grid--kpis {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+    align-items: stretch;
+
+    @media (max-width: 1200px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 768px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 480px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.admin-grid--sections {
+    margin-bottom: 2rem;
+}
+
+.admin-panel {
+    background: #fff;
+    border: 1.5px solid rgba(15, 43, 76, 0.08);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.75rem;
+}
+
+.admin-panel__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.25rem;
+    gap: 1rem;
+}
+
+.admin-panel__title {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-main);
+
+    i {
+        font-size: 1.15rem;
+        color: var(--color-secondary);
+    }
+}
+
+.admin-panel > .admin-panel__title {
+    margin-bottom: 1.25rem;
+}
+
+.admin-panel__link {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-secondary);
+    white-space: nowrap;
+}
+
+.admin-table-wrap {
+    background: #fff;
+    border: 1.5px solid rgba(15, 43, 76, 0.08);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    padding: 0.25rem 0;
+}
+
+.admin-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Notices strictes formulaires */
+.form-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin: 0.4rem 0 0;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: rgba(192, 57, 43, 0.07);
+    border: 1.5px solid rgba(192, 57, 43, 0.28);
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #9b2318;
+
+    i {
+        font-size: 1rem;
+        flex-shrink: 0;
+        color: #c0392b;
+        margin-top: 0.02rem;
+    }
+
+    span {
+        flex: 1;
+    }
+
+    &--inline {
+        margin-top: 0.5rem;
+    }
+}
+
+/* Bannière objet restitué / réclamation approuvée */
+.resolved-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    padding: 1rem 1.1rem;
+    margin: 0 1.1rem 0;
+    border-radius: var(--radius-md);
+    background: linear-gradient(
+        135deg,
+        rgba(15, 43, 76, 0.04) 0%,
+        rgba(39, 174, 96, 0.08) 100%
+    );
+    border: 1.5px solid rgba(15, 43, 76, 0.1);
+    border-left: 4px solid #27ae60;
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: rgba(39, 174, 96, 0.12);
+        color: #1a6b3c;
+
+        i {
+            font-size: 1.35rem;
+        }
+    }
+
+    &__content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    &__title {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 0.88rem;
+        font-weight: 800;
+        color: var(--color-main);
+        margin-bottom: 0.25rem;
+    }
+
+    &__text {
+        font-family: var(--font-body);
+        font-size: 0.78rem;
+        color: var(--color-text);
+        opacity: 0.75;
+        line-height: 1.5;
+        margin: 0 0 0.6rem;
+    }
+
+    &__contact {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.45rem 0.75rem;
+        border-radius: var(--radius-sm);
+        background: #fff;
+        border: 1.5px solid rgba(15, 43, 76, 0.1);
+        font-family: var(--font-body);
+        font-size: 0.78rem;
+        color: var(--color-main);
+
+        i {
+            font-size: 1rem;
+            color: var(--color-secondary);
+        }
+
+        a {
+            font-weight: 700;
+            color: var(--color-secondary);
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    &__sealed {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        margin-top: 0.65rem;
+        padding: 0.35rem 0.65rem;
+        border-radius: var(--radius-sm);
+        background: rgba(15, 43, 76, 0.05);
+        font-family: var(--font-body);
+        font-size: 0.68rem;
+        font-weight: 600;
+        color: var(--color-main);
+        opacity: 0.55;
+
+        i {
+            font-size: 0.9rem;
+        }
+    }
+}

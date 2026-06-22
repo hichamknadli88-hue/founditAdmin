@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\views\\itemslistview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\views\\itemslistview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\api\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\api\\apiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\controls\\uifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\controls\\uifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\api\\founditapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\api\\founditapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|c:\\users\\hp\\desktop\\pfe\\founditadmin\\founditadmin\\founditadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|FoundItAdmin\\FoundItAdmin.csproj|solutionrelative:founditadmin\\founditadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiException.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Api\\ApiException.cs",
+              "RelativeDocumentMoniker": "FoundItAdmin\\Api\\ApiException.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Api\\ApiException.cs*",
+              "RelativeToolTip": "FoundItAdmin\\Api\\ApiException.cs*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:02:49.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemsListView.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Views\\ItemsListView.cs",
+              "RelativeDocumentMoniker": "FoundItAdmin\\Views\\ItemsListView.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Views\\ItemsListView.cs",
+              "RelativeToolTip": "FoundItAdmin\\Views\\ItemsListView.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAgwB4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T03:53:34.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UiFactory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Controls\\UiFactory.cs",
+              "RelativeDocumentMoniker": "FoundItAdmin\\Controls\\UiFactory.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Controls\\UiFactory.cs",
+              "RelativeToolTip": "FoundItAdmin\\Controls\\UiFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T14:52:48.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoundItApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Api\\FoundItApiClient.cs",
+              "RelativeDocumentMoniker": "FoundItAdmin\\Api\\FoundItApiClient.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Api\\FoundItApiClient.cs",
+              "RelativeToolTip": "FoundItAdmin\\Api\\FoundItApiClient.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAcwAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:13:08.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiModels.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Models\\ApiModels.cs",
+              "RelativeDocumentMoniker": "FoundItAdmin\\Models\\ApiModels.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\Models\\ApiModels.cs",
+              "RelativeToolTip": "FoundItAdmin\\Models\\ApiModels.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA1wG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T03:59:01.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoundItAdmin.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\FoundItAdmin.csproj",
+              "RelativeDocumentMoniker": "FoundItAdmin\\FoundItAdmin.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\pfe\\FoundItAdmin\\FoundItAdmin\\FoundItAdmin.csproj",
+              "RelativeToolTip": "FoundItAdmin\\FoundItAdmin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-21T19:17:08.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
